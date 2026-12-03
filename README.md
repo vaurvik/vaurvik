@@ -28,8 +28,6 @@
       <a href="#stack"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge&logo=onlyoffice&logoColor=white" alt="Projects" /></a>
       &nbsp;
       <a href="#projects"><img src="https://img.shields.io/badge/Projects-000000?style=for-the-badge&logo=protondrive&logoColor=white" alt="Projects" /></a>
-      &nbsp;
-      <a href="https://github.com/Auvexis"><img src="https://img.shields.io/badge/Auvexis-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Auvexis" /></a>
     </td>
   </tr>
   <tr>
@@ -40,13 +38,13 @@
   <tr>
     <td valign="top" width="68%">
       <br>
-      <b>Fullstack developer and AI engineer focused on product engineering, local-first software, automation and premium technical interfaces.</b>
+      <b>Fullstack developer and AI engineer focused on product engineering, local-first software and automations </b>
+      <br><br>
+      <b>My public repositories are only a small glimpse of what I actually build. Most of my best work lives in private repositories, so you won't find my most impressive projects here on GitHub.</b>
       <br><br>
       I build web applications, desktop software, automations and AI-powered systems with strong architecture, polished UX and an obsession with practical performance.
       <br><br>
       My current work mixes <b>TypeScript</b>, <b>Python</b> and <b>Go</b> across backend platforms, local AI pipelines, workflow automation and multi-window desktop experiences. I also build intelligent assistants, chatbot systems and integrations that connect CRMs, ERPs and e-commerce operations.
-      <br><br>
-      The projects that best represent this direction today are <b>Fabric</b>, a low-code local automation workspace, and <b>Renderizer</b>, a framework for lightweight multi-window Electron apps that keeps the frontend runtime unified.
     </td>
     <td align="center" valign="middle" width="32%">
       <img src="./assets/Vertical_Banner.gif" width="100%" alt="Andre vertical banner" />
