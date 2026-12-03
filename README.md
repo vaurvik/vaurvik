@@ -103,8 +103,6 @@
         If you want to talk about fullstack engineering, AI workflows, desktop apps, automation or product architecture, I am always happy to connect.
       </p>
       <p>
-        <a href="https://github.com/Auvexis"><img src="https://img.shields.io/badge/Auvexis-000000?style=for-the-badge&logo=github&logoColor=white" alt="Auvexis" /></a>
-        &nbsp;
         <a href="mailto:vaurvik@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
       </p>
     </td>
