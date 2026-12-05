@@ -40,11 +40,9 @@
       <br>
       <b>Fullstack developer and AI engineer focused on product engineering, local-first software and automations </b>
       <br><br>
-      <b>My public repositories are only a small glimpse of what I actually build. Most of my best work lives in private repositories, so you won't find my most impressive projects here on GitHub.</b>
-      <br><br>
       I build web applications, desktop software, automations and AI-powered systems.
       <br><br>
-      My current work mixes <b>TypeScript</b>, <b>Python</b> and <b>Go</b> across backend platforms, local AI pipelines, workflow automation and multi-window desktop experiences. I also build intelligent assistants, chatbot systems and integrations that connect CRMs, ERPs and e-commerce operations.
+      My current work mixes <b>TypeScript</b>, <b>Python</b> and <b>Go</b> across backend platforms, local AI pipelines, workflow automation and multi-window desktop experiences. I also build chatbots and integrations that connect CRMs, ERPs and e-commerce operations.
     </td>
     <td align="center" valign="middle" width="32%">
       <img src="./assets/Vertical_Banner.gif" width="100%" alt="Andre vertical banner" />
